@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Gloamhold</title>
+<meta name="claude:search" content="Gloamhold is an original 2D dungeon management strategy game played in the browser. You are the Wick, a living flame underground: dig tunnels, build rooms, attract creatures, repel raids from the surface and take over rival holds. It has a six-level campaign, an endless mode, adjustable raids, touch controls and pinch zoom, with glowing top-down art in plum, teal and coral.">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Alegreya+Sans:wght@400;500;700;800&family=Grenze+Gotisch:wght@500;700&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<canvas id="view" aria-label="Game map"></canvas>
+<div id="hud" hidden>
+  <header id="top">
+    <div id="res"></div>
+    <div id="ctl"></div>
+  </header>
+  <aside id="goals"></aside>
+  <div id="side"><canvas id="mini" width="176" height="140" aria-label="Minimap"></canvas><div id="zoom"></div></div>
+  <div id="news" aria-live="polite"></div>
+  <div id="card" hidden></div>
+  <div id="hint" hidden></div>
+  <footer id="dock"><div id="tray" hidden></div><nav id="tools"></nav></footer>
+</div>
+<div id="panel" hidden></div>
+<div id="screen"></div>
+<script src="js/data.js"></script>
+<script src="js/world.js"></script>
+<script src="js/sim.js"></script>
+<script src="js/audio.js"></script>
+<script src="js/creatures.js"></script>
+<script src="js/render.js"></script>
+<script src="js/ui.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
